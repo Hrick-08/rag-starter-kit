@@ -1,0 +1,12 @@
+bs/
+.venv/
+pipeline/__pycache__/
+__pycache__/
+
+uploads/
+
+rag_agent_refactored.py
+rag_agent.py
+rag_web.py
+.env
+
